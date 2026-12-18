@@ -7,6 +7,7 @@ My personal collection of agent skills, installable with the [skills](https://sk
 | Category | Skill | What it does |
 |---|---|---|
 | `code-review` | [`adversarial-review-feedback`](skills/code-review/adversarial-review-feedback/SKILL.md) | Checks each claim in a PR review against the code, fixes only what holds up, logs the outcomes in the PR description, then commits and pushes. |
+| `code-review` | [`diffcop-loop`](skills/code-review/diffcop-loop/SKILL.md) | Checks [Diffcop](https://github.com/BrianEstrada/diffcop) feedback on a GitHub PR, verifies findings, pushes tested fixes and waits for CI to report **All good**. |
 | `kotlin` | [`kotlin-backend-testing`](skills/kotlin/kotlin-backend-testing/SKILL.md) | Writing and fixing Kotlin backend tests: Kotest, MockK, Strikt, `@MicronautTest` and Testcontainers. |
 
 ## Install
